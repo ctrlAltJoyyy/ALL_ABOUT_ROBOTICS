@@ -1,9 +1,9 @@
-# Hi, I'm Ahad Hossain 👋
+# Hi, I'm JOY 👋
 
 ⚡ **Electrical & Electronic Engineering (EEE) Undergraduate**  
 🔭 Working on: **Embedded Systems, Firmware & Software Development**  
 🌱 Currently learning: **STM32 / RTOS, AI/ML, and Full-Stack Web**  
-📫 Reach me at: [your.email@example.com](ahadjoy4@gmail.com)
+📫 Reach me at: [ahadjoy4@gmail.com](ahadjoy4@gmail.com)
 
 ---
 
@@ -23,6 +23,6 @@
 ### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ctrlAltJoyyy&show_icons=true&theme=tokyonight" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ctrlAltJoyyy&layout=compact&theme=tokyonight" height="150" />
 </p>
