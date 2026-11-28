@@ -1,11 +1,28 @@
-# Robotics Learning Journey 🤖
+# Hi, I'm Ahad Hossain 👋
 
-This repository tracks my progress as I learn robotics from the ground up. It contains my practice code, circuit diagrams, notes, and small projects.
+⚡ **Electrical & Electronic Engineering (EEE) Undergraduate**  
+🔭 Working on: **Embedded Systems, Firmware & Software Development**  
+🌱 Currently learning: **STM32 / RTOS, AI/ML, and Full-Stack Web**  
+📫 Reach me at: [your.email@example.com](ahadjoy4@gmail.com)
 
-### What's Inside
-* **Basics & Theory:** Notes on electronics, sensors, actuators, and kinematics.
-* **Microcontrollers & Firmware:** Practice code for interfacing hardware, timers, and communication protocols.
-* **Mini Projects:** Small hands-on builds testing what I've learned along the way.
+---
 
-### Goal
-To build a solid foundation in both hardware and software—moving from simple sensor tests to complete, working robotic systems.
+### 🛠️ Tech Stack
+
+**Languages & Software**  
+![Software Skills](https://skillicons.dev/icons?i=c,cpp,py,js,nodejs,react,git,linux,vscode)
+
+**Hardware & Engineering Tools**  
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+
+---
+
+### 📊 GitHub Activity
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="150" />
+</p>
